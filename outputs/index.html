@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#1676c9">
+  <meta name="description" content="权威软件站重制版 beta1.2 · 精选实用软件，直达官方页面。">
+  <title>权威软件站重制版 beta1.2</title>
+  <style>
+    :root{color-scheme:light;--blue:#1676c9;--blue-dark:#064b91;--ink:#263342;--muted:#718093;--paper:#e9edf2;--line:#c5ced8}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;min-height:100vh;color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Helvetica Neue","PingFang SC","Microsoft YaHei",sans-serif;background-color:#dce2e9;background-image:-webkit-repeating-linear-gradient(0deg,rgba(255,255,255,.18) 0,rgba(255,255,255,.18) 1px,rgba(84,105,128,.035) 1px,rgba(84,105,128,.035) 2px);background-image:repeating-linear-gradient(0deg,rgba(255,255,255,.18) 0,rgba(255,255,255,.18) 1px,rgba(84,105,128,.035) 1px,rgba(84,105,128,.035) 2px)}
+    a{color:inherit;text-decoration:none}.wrap{width:min(980px,calc(100% - 32px));margin:auto}
+    .topbar{position:sticky;top:0;z-index:5;background:-webkit-linear-gradient(#71b7ee 0%,#3e91d5 11%,#1876c5 49%,#0862b0 50%,#0b5ca3 100%);border-top:1px solid #a8dbff;border-bottom:1px solid #164a76;box-shadow:inset 0 1px rgba(255,255,255,.62),0 2px 5px rgba(26,45,66,.35)}.nav{height:62px;display:flex;align-items:center;justify-content:space-between;gap:16px;text-shadow:0 -1px rgba(0,44,88,.55),0 1px rgba(255,255,255,.22)}.brand{display:flex;align-items:center;gap:10px;min-width:0}.logo-window{display:block;width:52px;height:52px;position:relative;overflow:hidden;flex:none;border-radius:9px;border:1px solid rgba(255,255,255,.42);box-shadow:inset 0 1px 3px rgba(0,0,0,.4),0 1px rgba(255,255,255,.3);background:-webkit-linear-gradient(#272727,#050505)}.logo-window img{position:absolute;width:100%;height:100%;left:0;top:0;object-fit:contain;mix-blend-mode:screen}.brand-copy{display:flex;align-items:center;gap:9px;min-width:0}.brand-name{font-size:17px;font-weight:700;color:white;white-space:nowrap}.beta{font-size:9px;color:#fff;border:1px solid rgba(255,255,255,.48);background:-webkit-linear-gradient(#4a9bda,#1266ad);padding:4px 6px;border-radius:5px;white-space:nowrap;box-shadow:inset 0 1px rgba(255,255,255,.38)}.nav-action{font:inherit;cursor:pointer;border:1px solid #06477f;border-radius:7px;padding:7px 12px;color:#fff;font-size:12px;white-space:nowrap;background:-webkit-linear-gradient(#70b6ed 0%,#3989cb 48%,#1764a7 51%,#2879b7 100%);box-shadow:inset 0 1px rgba(255,255,255,.65),0 1px rgba(255,255,255,.25)}
+    .page{display:none;min-height:calc(100vh - 62px);padding-bottom:104px}.page.active{display:block}.hero{padding:38px 0 27px}.eyebrow{color:#4e6e8f;font-size:11px;font-weight:700;letter-spacing:.13em;text-transform:uppercase;display:flex;align-items:center;gap:9px}.eyebrow:before{content:"";height:2px;width:22px;background:#8ea4ba}h1{font-size:clamp(29px,4.2vw,42px);line-height:1.18;letter-spacing:-.03em;margin:13px 0 9px;color:#23374c;text-shadow:0 1px white}.hero h1 span{color:#2479ba}.intro{margin:0;color:#5f6f80;font-size:14px;line-height:1.7;max-width:640px}.searchbox{margin-top:19px;display:flex;align-items:center;gap:10px;width:min(600px,100%);height:43px;background:-webkit-linear-gradient(#fff,#f5f7f9);border:1px solid #aeb8c3;border-radius:8px;padding:0 12px;box-shadow:inset 0 1px 3px rgba(45,63,80,.17),0 1px rgba(255,255,255,.8)}.searchbox:focus-within{border-color:#4b95d0;box-shadow:inset 0 1px 3px rgba(45,63,80,.12),0 0 0 3px rgba(61,142,207,.16)}.searchbox svg{color:#75869a;flex:none}.searchbox input{width:100%;background:none;border:0;outline:0;color:#29394a;font:inherit;font-size:14px}.searchbox input::placeholder{color:#8995a2}.shortcut{font-size:10px;color:#708092;border:1px solid #c6cdd4;border-radius:4px;padding:3px 5px;white-space:nowrap;background:-webkit-linear-gradient(#fff,#e7ebef)}.hero-note{margin-top:9px;color:#6c7b8c;font-size:11px}.hero-note b{color:#236eaa;font-weight:700}
+    .legacy-callout{margin:0 auto 18px;color:#c4962d;text-align:center;font-size:30px;font-weight:800;line-height:1.3;text-shadow:0 1px #fff5d7,0 2px 2px rgba(69,49,10,.28)}.welcome-message{margin:0 0 12px;color:#256eaa;font-size:16px;font-weight:700;text-shadow:0 1px #fff}.section{padding:12px 0 35px}.section-head{display:flex;align-items:end;justify-content:space-between;margin-bottom:14px;gap:15px}.kicker{font-size:10px;letter-spacing:.13em;color:#718196;margin-bottom:5px;font-weight:700}.section h2{font-size:21px;letter-spacing:-.02em;margin:0;color:#293e54;text-shadow:0 1px white}.section-desc{color:#6e7d8e;font-size:12px;margin:5px 0 0}.filters{display:flex;gap:5px;flex-wrap:wrap}.filter{font:inherit;font-size:10px;color:#4b5f74;background:-webkit-linear-gradient(#fff,#e7ebef);border:1px solid #aeb9c4;padding:7px 10px;border-radius:6px;cursor:pointer;box-shadow:inset 0 1px white,0 1px rgba(40,55,72,.12);text-shadow:0 1px white}.filter:hover,.filter.active{color:white;border-color:#07549b;background:-webkit-linear-gradient(#63a9e2,#1674be 48%,#075ca7 50%,#267abd);text-shadow:0 -1px #07549b;box-shadow:inset 0 1px rgba(255,255,255,.5),0 1px rgba(40,55,72,.2)}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:11px}.card{border:1px solid #aeb9c4;background:-webkit-linear-gradient(#fff 0,#f9fafb 30%,#edf1f4 100%);border-radius:9px;padding:15px;min-height:177px;display:flex;flex-direction:column;box-shadow:inset 0 1px white,0 1px 2px rgba(39,57,76,.13);transition:transform .16s,box-shadow .16s}.card:hover{transform:translateY(-2px);box-shadow:inset 0 1px white,0 4px 9px rgba(39,57,76,.18)}.card-top{display:flex;align-items:center;gap:10px}.app-icon{width:42px;height:42px;border-radius:10px;display:grid;place-items:center;font-size:17px;font-weight:700;color:#fff;background:-webkit-linear-gradient(145deg,#559bd4 0%,#2675b8 52%,#145a98);border:1px solid rgba(20,65,107,.45);box-shadow:inset 0 1px rgba(255,255,255,.65),0 1px 2px rgba(31,52,74,.28);text-shadow:0 -1px rgba(0,0,0,.25);flex:none}.app-icon.chrome{background:conic-gradient(#e94436 0 120deg,#f6c344 120deg 235deg,#36a66a 235deg 300deg,#e94436 300deg)}.app-icon.vscode{color:#fff;background:-webkit-linear-gradient(#54a9e7,#0870be)}.app-icon.archive{color:#fff2c5;background:-webkit-linear-gradient(#d7a649,#98620d)}.app-icon.vlc{color:#fff;background:-webkit-linear-gradient(#777,#343434)}.app-icon.note{color:#e4f5ff;background:-webkit-linear-gradient(#53a7cf,#146c9b)}.app-icon.tools{color:#f5ecff;background:-webkit-linear-gradient(#a580d0,#68439b)}.app-name{font-size:14px;font-weight:700;color:#26384a}.app-maker{font-size:10px;color:#718093;margin-top:3px}.tag{margin-left:auto;align-self:flex-start;font-size:9px;color:#55708a;border:1px solid #bac6d0;padding:3px 5px;border-radius:4px;background:-webkit-linear-gradient(#fff,#e9eef2);box-shadow:inset 0 1px white}.card p{color:#5f6e7e;font-size:11px;line-height:1.65;margin:12px 0 13px}.card-bottom{margin-top:auto;display:flex;align-items:center;justify-content:space-between}.category{font-size:10px;color:#728195}.visit{font-size:11px;color:#146cae;display:flex;align-items:center;gap:5px;font-weight:650}.visit:hover{color:#064d88}.visit svg{transition:transform .18s}.visit:hover svg{transform:translate(2px,-2px)}.empty{display:none;color:#6d7e90;text-align:center;padding:34px 10px;border:1px dashed #aeb9c4;border-radius:8px;background:rgba(255,255,255,.45)}.empty.show{display:block}
+    .about{border:1px solid #b4bec8;border-radius:8px;background:-webkit-linear-gradient(#fdfefe,#e8edf1);padding:17px 19px;display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:24px;box-shadow:inset 0 1px white,0 1px 2px rgba(39,57,76,.12)}.about h3{font-size:13px;margin:0 0 5px;color:#344b62}.about p{font-size:10px;color:#6c7d8e;margin:0;line-height:1.65}.about-mark{color:#3479b0;font-size:10px;letter-spacing:.1em;white-space:nowrap}.footer{border-top:1px solid #bdc6cf;padding:15px 0 25px;color:#718093;font-size:10px;display:flex;justify-content:space-between;gap:12px}.footer strong{color:#40566d;font-weight:650}
+    .resource-hero{padding:35px 0 19px}.resource-hero h1{margin-top:11px}.resource-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:11px}.resource-card{min-height:104px;display:flex;align-items:center;gap:13px;padding:15px;border:1px solid #aeb9c4;border-radius:9px;background:-webkit-linear-gradient(#fff,#edf1f4);box-shadow:inset 0 1px white,0 1px 2px rgba(39,57,76,.13)}.resource-card:hover{box-shadow:inset 0 1px white,0 3px 8px rgba(39,57,76,.18)}.resource-symbol{width:42px;height:42px;flex:none;border-radius:10px;display:grid;place-items:center;color:#fff;font-size:18px;background:-webkit-linear-gradient(#69b2ea,#1875bf 50%,#075ba2 51%,#3487c5);border:1px solid #206399;box-shadow:inset 0 1px rgba(255,255,255,.6),0 1px 2px #8999a8}.resource-copy{flex:1}.resource-copy strong{display:block;font-size:13px;color:#2d4359}.resource-copy span{display:block;color:#718093;font-size:10px;margin-top:4px;line-height:1.5}.resource-arrow{color:#8292a2;font-size:21px;text-shadow:0 1px white}.resource-group{margin:19px 0 8px;font-weight:700;color:#455d74;font-size:13px;text-shadow:0 1px white}.legacy-step-button{margin-left:auto;margin-right:auto}.resource-link-button{display:block;width:50vw;padding:11px 12px;margin:10px 0 20px;border:1px solid #07549b;border-radius:8px;background:-webkit-linear-gradient(#65ade5 0%,#1976bf 48%,#075ca7 50%,#287fbc 100%);box-shadow:inset 0 1px rgba(255,255,255,.65),0 1px 2px rgba(39,57,76,.24);color:#fff;text-align:center;text-decoration:none;font-size:13px;font-weight:700;text-shadow:0 -1px #07549b}a.resource-link-button:hover{background:-webkit-linear-gradient(#78b9eb,#0b65aa);color:#fff}.bottom-tabs{position:fixed;z-index:8;bottom:0;left:0;right:0;height:68px;padding-bottom:env(safe-area-inset-bottom);display:flex;justify-content:center;background:-webkit-linear-gradient(#e9edf1 0%,#ccd3da 48%,#b7c0c9 49%,#dfe4e8 100%);border-top:1px solid #fff;box-shadow:0 -2px 6px rgba(42,59,77,.22)}.tab-inner{width:min(520px,100%);display:flex;justify-content:center}.tab{position:relative;flex:1;max-width:220px;border:0;background:transparent;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;color:#4f6071;font:inherit;font-size:10px;text-shadow:0 1px white;cursor:pointer}.tab-icon{width:29px;height:27px;display:grid;place-items:center;font-size:20px;color:#5d7185;text-shadow:0 1px white}.tab.active{color:#075ca6;font-weight:700}.tab.active .tab-icon{color:#126eb4;text-shadow:0 -1px white,0 1px rgba(255,255,255,.8)}.tab.active:before{content:"";position:absolute;inset:5px 12px 3px;border-radius:8px;background:-webkit-linear-gradient(rgba(255,255,255,.65),rgba(255,255,255,.06));border:1px solid rgba(255,255,255,.55);box-shadow:0 1px 2px rgba(44,61,78,.12);z-index:-1}.toast{position:fixed;left:50%;bottom:80px;transform:translate(-50%,12px);opacity:0;pointer-events:none;padding:9px 13px;border-radius:7px;background:-webkit-linear-gradient(#fff,#e6ebef);border:1px solid #aeb9c4;color:#3e556c;font-size:11px;transition:.2s;z-index:9;box-shadow:0 2px 6px #73808d}.toast.show{transform:translate(-50%,0);opacity:1}
+    @media(max-width:800px){.grid{grid-template-columns:repeat(2,1fr)}.hero{padding-top:30px}}
+    @media(max-width:560px){.wrap{width:calc(100% - 24px)}.nav{height:57px}.logo-window{width:44px;height:44px}.logo-window img{width:100%;height:100%;left:0}.brand{gap:7px}.brand-name{font-size:12px}.brand-copy{gap:6px}.beta{font-size:8px;padding:3px 5px}.nav-action{padding:6px 8px;font-size:10px}.hero{padding:25px 0 18px}h1{font-size:30px}.intro{font-size:12px}.shortcut{display:none}.section-head{align-items:flex-start;flex-direction:column}.filters{gap:5px}.filter{padding:6px 8px;font-size:9px}.grid{grid-template-columns:1fr;gap:8px}.card{min-height:155px;padding:13px}.resource-hero{padding:25px 0 14px}.resource-grid{grid-template-columns:1fr;gap:8px}.about{padding:14px;align-items:flex-start;flex-direction:column}.footer{flex-direction:column}.bottom-tabs{height:64px}}
+
+    /* Legacy Safari fallbacks (including iOS 6): fixed widths and old WebKit box layout. */
+    body{color:#263342}h1{font-size:42px}.wrap{width:94%;max-width:980px}
+    .nav,.brand,.brand-copy,.searchbox,.section-head,.card-top,.card-bottom,.about,.footer,.resource-card,.bottom-tabs,.tab-inner,.tab{display:-webkit-box;-webkit-box-align:center}
+    .nav{-webkit-box-pack:justify}.brand-copy{-webkit-box-pack:start}.section-head,.about,.footer{-webkit-box-pack:justify}
+    .searchbox input,.resource-copy{-webkit-box-flex:1;min-width:0}.brand{min-width:0}.brand-copy{min-width:0}.brand-name{overflow:hidden;text-overflow:ellipsis}
+    .grid{display:block;overflow:hidden;margin:0 -1%}.grid:after,.resource-grid:after{content:"";display:block;clear:both}.card{display:block;float:left;width:31.33%;margin:0 1% 11px}.card-top{display:-webkit-box}.card-bottom{display:-webkit-box}.app-icon{display:block;text-align:center;line-height:42px}.resource-grid{display:block;overflow:hidden;margin:0 -0.5%}.resource-card{display:block;float:left;width:49%;margin:0 0.5% 10px}.resource-symbol{float:left;text-align:center;line-height:42px;margin-right:13px}.resource-copy{overflow:hidden}.resource-arrow{float:right;margin-left:8px}.bottom-tabs{-webkit-box-pack:center}.tab-inner{width:100%;max-width:520px;-webkit-box-pack:center}.tab{-webkit-box-flex:1;-webkit-box-orient:vertical;-webkit-box-pack:center;-webkit-box-align:center;max-width:220px}.tab-icon{display:block;text-align:center;line-height:27px}.brand-name{margin-right:7px}
+    .logo-window img{mix-blend-mode:normal}.page{min-height:600px}.nav-action{white-space:nowrap}.brand .logo-window{margin-right:8px}.card-top .app-icon{margin-right:10px}.card-top>div:nth-child(2){-webkit-box-flex:1}.searchbox svg{margin-right:8px}.filters .filter{margin:0 4px 4px 0}.resource-card{position:relative;padding-right:42px}.resource-symbol{position:absolute;left:15px;top:15px}.resource-copy{margin-left:55px}.resource-arrow{position:absolute;right:14px;top:28px}
+    @media(max-width:800px){.card{width:48%;margin:0 1% 10px}}
+    @media(max-width:560px){.wrap{width:calc(100% - 24px)}.section-head,.about,.footer{-webkit-box-orient:vertical;-webkit-box-align:start}h1{font-size:30px}.card{float:none;width:98%;margin:0 1% 8px}.resource-card{float:none;width:99%;margin:0 0.5% 8px}.nav-action{font-size:10px;padding:6px 8px}.brand-name{font-size:12px}}
+
+    /* Modern browsers restore the richer layout after the old-WebKit fallbacks. */
+    @supports (display:grid){
+      .nav,.nav-actions,.brand,.brand-copy,.searchbox,.section-head,.card-top,.card-bottom,.about,.footer,.resource-card,.bottom-tabs,.tab-inner,.tab{display:flex}
+      .grid{display:grid;overflow:visible;margin:0}.card{display:flex;float:none;width:auto;margin:0}
+      .resource-grid{display:grid;overflow:visible;margin:0}.resource-card{display:flex;float:none;width:auto;margin:0;padding:15px}
+      .resource-symbol{position:static;float:none;display:grid;margin:0;line-height:normal}.resource-copy{margin:0}.resource-arrow{position:static;float:none;margin-left:8px}
+      .tab-inner{width:min(520px,100%)}.tab{display:flex;-webkit-box-orient:horizontal;max-width:220px}.tab-icon{display:grid;line-height:normal}
+      .brand .logo-window{margin-right:0}
+    }
+
+    .about-brand{text-align:center;margin:22px auto 12px;padding:0 0 24px}.about-logo{display:block;width:184px;height:184px;margin:0 auto 10px;border:1px solid #aa8743;border-radius:16px;background:#050505;box-shadow:inset 0 1px rgba(255,255,255,.24),0 4px 10px rgba(44,58,73,.23)}.about-site-name{color:#c99a2e;font-size:36px;font-weight:800;line-height:1.25;text-shadow:0 1px #fff4d6,0 2px 2px rgba(69,49,10,.36)}.about-date{margin-top:10px;color:#607389;font-size:15px}.about-live{margin-top:8px;color:#425b74;font-size:15px;font-weight:600;line-height:1.5}.about-qq{margin-top:8px;color:#425b74;font-size:18px;font-weight:600}
+    @media(max-width:560px){.legacy-callout{font-size:25px}.announcement-trigger{font-size:10px;padding:6px 8px}.about-brand{margin-top:18px}.about-logo{width:150px;height:150px;border-radius:13px}.about-site-name{font-size:30px}.about-date{font-size:14px}.about-qq{font-size:16px}}
+
+    .nav-actions{display:-webkit-box;-webkit-box-align:center}.announcement-trigger{font:inherit;cursor:pointer;border:1px solid #06477f;border-radius:7px;padding:7px 12px;color:#fff;font-size:12px;white-space:nowrap;background:-webkit-linear-gradient(#70b6ed 0%,#3989cb 48%,#1764a7 51%,#2879b7 100%);box-shadow:inset 0 1px rgba(255,255,255,.65),0 1px rgba(255,255,255,.25);margin-right:8px}
+    .announcement-overlay{display:none;position:fixed;top:0;right:0;bottom:0;left:0;z-index:20;background:rgba(18,36,55,.48)}.announcement-overlay.show{display:block}.announcement-card{position:relative;width:calc(100% - 40px);max-width:360px;margin:28vh auto 0;padding:22px 20px 18px;text-align:center;border:1px solid #91a2b3;border-radius:12px;background:-webkit-linear-gradient(#fff,#e8edf2);box-shadow:inset 0 1px white,0 8px 28px rgba(16,35,54,.35)}.announcement-card h2{margin:0 0 12px;color:#304a63;font-size:20px}.announcement-card p{margin:0 0 20px;color:#65788c;font-size:14px;line-height:1.65;text-align:left;word-wrap:break-word}.announcement-close{position:absolute;right:9px;top:7px;border:0;background:transparent;color:#718398;font-size:24px;line-height:1;cursor:pointer}.announcement-ok{min-width:100px;padding:8px 16px;border:1px solid #07549b;border-radius:7px;background:-webkit-linear-gradient(#65ade5,#1674bb 50%,#075ca7 51%,#287fbc);color:#fff;font:inherit;font-weight:700;text-shadow:0 -1px #07549b;cursor:pointer;box-shadow:inset 0 1px rgba(255,255,255,.55),0 1px 2px rgba(39,57,76,.22)}
+    .resource-link-button.legacy-step-button{margin-left:auto;margin-right:auto}
+    .bilibili-link{display:block;width:50%;min-width:200px;max-width:480px;margin:20px auto 0;padding:11px 12px;text-align:center;color:#fff;font-size:14px;font-weight:700;border:1px solid #a82e62;border-radius:8px;background:-webkit-linear-gradient(#ee87b5 0%,#d94c8d 48%,#b92c6b 50%,#cd4380 100%);box-shadow:inset 0 1px rgba(255,255,255,.6),0 2px 3px rgba(91,42,65,.25);text-shadow:0 -1px #962555;text-decoration:none}
+    .about-group{text-align:center;margin:14px auto 0;color:#425b74;font-size:16px;font-weight:600}
+    .resource-zone-row:after{content:"";display:block;clear:both}.resource-zone-row .resource-link-button{float:left;width:49%;margin:10px 0 20px}.resource-zone-row .resource-link-button+.resource-link-button{margin-left:2%}
+    .download-app{padding:14px;border:1px solid #aeb9c4;border-radius:9px;background:-webkit-linear-gradient(#fff,#edf1f4);box-shadow:inset 0 1px #fff,0 1px 2px rgba(39,57,76,.16)}.download-app:after{content:"";display:block;clear:both}.download-app img{display:block;float:left;width:72px;height:72px;margin-right:14px;border-radius:12px;border:1px solid #aeb9c4}.download-app-info{overflow:hidden}.download-app h3{margin:0;color:#26384a;font-size:18px}.download-app p{margin:4px 0;color:#607389;font-size:13px}.download-app .resource-link-button{display:inline-block;width:auto;margin:7px 0 0;padding:7px 14px;font-size:12px}
+    .download-app+.download-app{margin-top:10px}
+    .jailbreak-tag{display:inline-block;vertical-align:middle;padding:2px 6px;border:1px solid #b78c39;border-radius:4px;background:-webkit-linear-gradient(#fff4cc,#e8cf88);color:#765719;font-size:10px;font-weight:700;text-shadow:0 1px #fff5d7}
+    .contribution-area{margin:20px auto 0}.contribute-trigger{display:block;width:50%;min-width:200px;max-width:480px;margin:0 auto;padding:10px 12px;border:1px solid #07549b;border-radius:8px;background:-webkit-linear-gradient(#65ade5,#1976bf 48%,#075ca7 50%,#287fbc);color:#fff;font:inherit;font-weight:700;text-shadow:0 -1px #07549b;box-shadow:inset 0 1px rgba(255,255,255,.65),0 2px 3px rgba(39,57,76,.2);cursor:pointer}.tutorial-content{display:none;margin:16px 0 0;padding:18px;background:#f7f9fb;border:1px solid #aeb9c4;border-radius:9px;color:#34495e;font-size:14px;line-height:1.65;word-wrap:break-word}.tutorial-content.show{display:block}.tutorial-content h2{font-size:23px;margin:0 0 10px}.tutorial-content h3{font-size:18px;margin:22px 0 7px;color:#245c88}.tutorial-content h4{font-size:15px;margin:13px 0 5px}.tutorial-content p,.tutorial-content ul,.tutorial-content ol{margin:5px 0 10px}.tutorial-content a{color:#126cae;text-decoration:underline}.tutorial-content .tutorial-credit{font-size:12px;color:#65788c;margin:2px 0}.tutorial-donation{display:block;width:128px;height:128px;border-radius:8px}
+    .contribution-buttons{max-width:480px;margin:0 auto}.contribution-buttons:after{content:"";display:block;clear:both}.contribution-buttons .contribute-trigger{float:left;width:49%;min-width:0;max-width:none;margin:0;text-align:center}.contribution-buttons .contribute-trigger+.contribute-trigger{margin-left:2%}.tutorial-content{position:fixed;z-index:21;top:0;right:0;bottom:0;left:0;overflow:auto;-webkit-overflow-scrolling:touch;margin:0;padding:0;border:0;border-radius:0;background:rgba(18,36,55,.55)}.tutorial-sheet{position:relative;width:92%;max-width:740px;margin:20px auto 90px;padding:22px 18px;background:#f7f9fb;border:1px solid #aeb9c4;border-radius:10px;box-shadow:0 6px 24px rgba(16,35,54,.3)}.tutorial-sheet h2{padding-right:24px}
+    .backup-link{text-align:center;margin:14px auto 0;text-decoration:none}
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap nav">
+      <a class="brand" href="#page-featured" aria-label="权威软件站首页">
+        <span class="logo-window"><img src="assets/brand-square.png" alt="权威金色书法 Logo" width="50" height="50"></span>
+        <span class="brand-copy"><span class="brand-name">权威软件站重制版</span><span class="beta">BETA 1.2</span></span>
+      </a>
+      <div class="nav-actions"><button class="announcement-trigger" id="announcement-trigger" type="button">公告</button></div>
+    </div>
+  </header>
+  <main class="page active" id="page-featured" aria-label="精选软件">
+    <section class="wrap hero">
+      <div class="eyebrow">SOFTWARE · CURATED</div>
+      <h1>找到趁手工具，<br><span>把好软件带回去。</span></h1>
+    </section>
+    <section class="wrap section" id="apps">
+      <div class="welcome-message">欢迎来到权威软件站！</div>
+      <div class="legacy-callout">老设备必做</div>
+      <div class="legacy-callout">第一步：安装爱思助手</div>
+      <a class="resource-link-button legacy-step-button" href="https://wwbwx.lanzout.com/b014wnh3jg">马上安装（密码6dpf）</a>
+      <div class="legacy-callout">第二步：设备越狱</div>
+      <a class="resource-link-button legacy-step-button" href="https://oldipa.com/">马上越狱</a>
+      <div class="section-head"><div><h2>最新app展示</h2></div></div>
+      <article class="download-app">
+        <img src="assets/phira.png" width="72" height="72" alt="phira 图标">
+        <div class="download-app-info">
+          <h3>phira <span class="jailbreak-tag">越狱</span></h3>
+          <p>iOS6带的动版</p>
+          <a class="resource-link-button" href="https://wwbwx.lanzout.com/iX0yB4kc1j6d">下载（密码ghy9）</a>
+        </div>
+      </article>
+      <article class="download-app">
+        <img src="assets/taigu2.png" width="72" height="72" alt="太鼓の達人２ 图标">
+        <div class="download-app-info">
+          <h3>太鼓の達人２ <span class="jailbreak-tag">越狱</span></h3>
+          <p>iOS 3.1.2</p>
+          <a class="resource-link-button" href="https://wwbwx.lanzout.com/iJZJo4kc1k0d">下载（密码6kjx）</a>
+        </div>
+      </article>
+    </section>
+  </main>
+  <main class="page" id="page-resources" aria-label="更多资源">
+    <section class="wrap resource-hero">
+      <div class="eyebrow">MORE RESOURCES · MORE TO EXPLORE</div>
+      <h1>更多好用资源，<br><span>从这里继续发现。</span></h1>
+      <p class="intro">常用工具之外，也为你整理了开发、设计与学习入口。点击卡片即可前往对应官方网站或项目页面。</p>
+    </section>
+    <section class="wrap section">
+      <div class="section-head"><div><div class="kicker">EXPLORE MORE</div><h2>资源导航</h2><p class="section-desc">精选平台、开源项目与实用服务。</p></div></div>
+      <div class="resource-group">爱思精选</div>
+      <div class="resource-zone-row">
+        <a class="resource-link-button" href="https://wwyx.lanzout.com/b014wlz9qf">1区（密码gssh）</a>
+        <a class="resource-link-button" href="https://wwbwx.lanzout.com/b014xh9o2h">2区（密码4g8i）</a>
+      </div>
+      <div class="resource-group">越狱精选</div>
+      <div class="resource-zone-row">
+        <a class="resource-link-button" href="https://wwbwx.lanzout.com/b014wlt9yh">1区（密码89yf）</a>
+        <a class="resource-link-button" href="https://wwbwx.lanzout.com/b014xh9o3i">2区（密码h258）</a>
+      </div>
+    </section>
+  </main>
+  <main class="page" id="page-about" aria-label="关于我们">
+    <section class="wrap resource-hero">
+      <div class="eyebrow">ABOUT · QUANWEI SOFTWARE</div>
+      <h1>关于我们，<br><span>权威软件站重制版。</span></h1>
+      <p class="intro">这里整理常用软件与实用资源入口，方便你快速浏览并前往对应的官方网站。</p>
+      <div class="about-brand">
+        <img class="about-logo" src="assets/brand-square.png" alt="权威软件站金色书法 Logo" width="184" height="184">
+        <div class="about-site-name">权威软件站</div>
+        <div class="about-date">建站时间2025.8.19</div>
+        <div class="about-date">上线时间2025.8.22 （所有版次网站）</div>
+        <div class="about-date">此网站创建时间2026.12.20</div>
+        <div class="about-live" id="site-age">网站已建立：正在计算…</div>
+        <div class="about-qq">站长QQ：3781574479</div>
+      </div>
+      <a class="bilibili-link" href="https://space.bilibili.com/3494350052920110?spm_id_from=333.1007.0.0">前往我的哔哩哔哩空间</a>
+      <div class="about-group">站长软件站qq群1104051521</div>
+      <div class="contribution-area">
+        <div class="contribution-buttons">
+          <a class="contribute-trigger" href="https://qwipa.mysxl.cn/3">为我们贡献ipa</a>
+          <button class="contribute-trigger" id="tutorial-trigger" type="button" aria-expanded="false" aria-controls="contribution-tutorial">教程</button>
+        </div>
+        <div class="tutorial-content" id="contribution-tutorial" aria-hidden="true">
+          <div class="tutorial-sheet" role="dialog" aria-labelledby="tutorial-title">
+          <button class="announcement-close" id="tutorial-close" type="button" aria-label="关闭教程">×</button>
+          <h2 id="tutorial-title">App Store app历史版本提取教程</h2>
+          <p class="tutorial-credit">来自于b站uid 1215785863，名字iPhone_4</p>
+          <p class="tutorial-credit">Time丨Brand发表于 2025-12-2 23:39</p>
+          <p class="tutorial-credit">本帖最后由 Time丨Brand 于 2026-9-5 10:50 编辑</p>
+          <h3>支持系统</h3>
+          <ul><li>Windows 10/8/7（由于使用了Fiddler库，因此需要.Net环境）。</li></ul>
+          <h3>使用方法</h3>
+          <h4>一、直接搜索方式</h4>
+          <ol>
+            <li>搜索APP，双击选择。</li>
+            <li>双击选择要下载的版本。</li>
+            <li>在iTunes中下载即可。</li>
+          </ol>
+          <h4>二、复制APP链接方式</h4>
+          <ol>
+            <li>在iTunes下载按钮右侧下拉菜单中选择【复制链接】。</li>
+            <li>双击选择要下载的版本。</li>
+            <li>在iTunes中下载即可。</li>
+          </ol>
+          <h3>常见问题</h3>
+          <h4>问：iTunes账号无法登录成功？</h4>
+          <ol><li>关闭本工具，重新登录 iTunes。</li><li>登录成功后再打开本工具。</li></ol>
+          <h4>问：iTunes对电脑进行授权时无法成功，反复授权？</h4>
+          <ol><li>关闭本工具，再进行授权。</li></ol>
+          <h4>问：无法搜索到APP历史版本号？（以下方法100%可解决）</h4>
+          <ol>
+            <li>不要拦截，先下载软件最新版。</li>
+            <li>在本工具中【安装管理】下找到对应IPA安装包，右键选择【查找版本ID】。</li>
+            <li>即可列出软件所有历史版本ID，版本号按新版到旧版排序。</li>
+          </ol>
+          <h4>问：iTunes 一直显示正在下载？</h4>
+          <ol><li>取消iTunes中的下载。</li><li>本工具【停止拦截】，再点击iTunes【继续下载】。</li></ol>
+          <h4>问：下载完APP后安装到手机上打开闪退？</h4>
+          <ol>
+            <li>在手机中卸载该APP。</li>
+            <li>使用下载此App的账号登录App Store，在App Store中随便下载一个应用，不要卸载。</li>
+            <li>使用同步助手重新安装。（如果仍闪退，尝试覆盖安装）</li>
+          </ol>
+          <h4>问：导入伪旧版App后，iTunes未检测到更新？</h4>
+          <ol>
+            <li>在iTunes更新列表页面下，按F5刷新。</li>
+            <li>如上述方法未解决，删除当列表所有文件，保留文件，再点击右下角检测更新按钮。</li>
+          </ol>
+          <h4>问：“已停止供货”的APP怎么抓取？（已失效）</h4>
+          <ol>
+            <li>取消拦截，下载该软件最新版。</li>
+            <li>在本助手里切换到【安装管理】，右键APP，选择【伪装旧版APP】。</li>
+            <li>双击【*_伪装版.ipa】（或右键，在文件夹中打开），将APP拖动到iTunes资料库，替换并检查更新，该软件变为更新状态。</li>
+            <li>【开始拦截】，在iTunes中更新该软件，即可正常下载该版本。</li>
+          </ol>
+          <h3>视频教程</h3>
+          <p><a href="https://www.bilibili.com/video/BV1VQ4y1M77t?spm_id_from=333.1369.0.0" target="_blank" rel="noopener noreferrer">视频教程链接</a></p>
+          <h3>下载地址</h3>
+          <h4>iOS任意版本号APP下载 v8.4</h4>
+          <ul>
+            <li>百度云：<a href="https://pan.baidu.com/s/1gLD1p6NOgXYR7_3k4nd7ng?pwd=ejd8" target="_blank" rel="noopener noreferrer">百度云下载</a>，提取码：ejd8</li>
+            <li>蓝奏云：<a href="https://wwanj.lanzouu.com/ioPpz46rze7e" target="_blank" rel="noopener noreferrer">蓝奏云下载</a></li>
+          </ul>
+          <h4>iTunes v12.6.5.3 下载</h4>
+          <ul>
+            <li><a href="https://secure-appldnld.apple.com/itunes12/091-87819-20180912-69177170-B085-11E8-B6AB-C1D03409AD2A6/iTunes64Setup.exe" target="_blank" rel="noopener noreferrer">64位</a></li>
+            <li><a href="https://secure-appldnld.apple.com/itunes12/091-87820-20180912-69177170-B085-11E8-B6AB-C1D03409AD2A5/iTunesSetup.exe" target="_blank" rel="noopener noreferrer">32位</a></li>
+          </ul>
+          <h3>捐助</h3>
+          <img class="tutorial-donation" src="assets/contribution-image.png" width="128" height="128" alt="捐助图片">
+          <p>支持贴者，让我有更多动力继续更新 💖.</p>
+          </div>
+        </div>
+      </div>
+      <a class="contribute-trigger backup-link" href="https://web.archive.org/save/" target="_blank" rel="noopener noreferrer">帮我们备份网站</a>
+    </section>
+  </main>
+  <div class="announcement-overlay" id="announcement-overlay" aria-hidden="true">
+    <div class="announcement-card" role="dialog" aria-labelledby="announcement-title">
+      <button class="announcement-close" id="announcement-close" type="button" aria-label="关闭公告">×</button>
+      <h2 id="announcement-title">公告</h2>
+      <p>123pan已经开始付费下载了，必须要有VIP才能下载。目前只能用蓝奏云了。站长在众人帮上搞点钱开蓝奏云会员，1.2beta是GPT做的，以后都用ai建站</p>
+      <button class="announcement-ok" id="announcement-ok" type="button">知道了</button>
+    </div>
+  </div>
+  <nav class="bottom-tabs" aria-label="页面导航"><div class="tab-inner"><button class="tab active" data-page="page-featured" aria-current="page"><span class="tab-icon" aria-hidden="true">✦</span><span>主页</span></button><button class="tab" data-page="page-resources"><span class="tab-icon" aria-hidden="true">▦</span><span>更多资源</span></button><button class="tab" data-page="page-about"><span class="tab-icon" aria-hidden="true">ⓘ</span><span>关于我们</span></button></div></nav>
+  <div class="toast" id="toast" role="status">按下 ⌘ K 可快速搜索</div>
+  <script>
+    (function(){
+      var tabs=document.querySelectorAll('.tab');
+      var pageControls=document.querySelectorAll('[data-page]');
+      var announcement=document.getElementById('announcement-overlay');
+      var ageDisplay=document.getElementById('site-age');
+      var siteStartedAt=Date.UTC(2025,7,22,12,0,0);
+      function updateSiteAge(){
+        var total=Math.floor(Math.max(0,new Date().getTime()-siteStartedAt)/1000);
+        var days=Math.floor(total/86400);
+        var hours=Math.floor((total%86400)/3600);
+        var minutes=Math.floor((total%3600)/60);
+        var seconds=total%60;
+        ageDisplay.innerHTML='网站已建立：'+days+'天 '+hours+'小时 '+minutes+'分 '+seconds+'秒';
+      }
+      updateSiteAge();window.setInterval(updateSiteAge,1000);
+      function toggleClass(el,name,on){
+        var classes=(' '+el.className+' ').replace(/\s+/g,' ');
+        var has=classes.indexOf(' '+name+' ')!==-1;
+        if(on&&!has){el.className+=(el.className?' ':'')+name;}
+        if(!on&&has){el.className=(' '+el.className+' ').replace(' '+name+' ',' ').replace(/^\s+|\s+$/g,'');}
+      }
+      var i;
+      function showPage(id){
+        var j,page;
+        for(j=0;j<tabs.length;j++){
+          toggleClass(tabs[j],'active',tabs[j].getAttribute('data-page')===id);
+          if(tabs[j].getAttribute('data-page')===id){tabs[j].setAttribute('aria-current','page');}
+          else{tabs[j].removeAttribute('aria-current');}
+        }
+        var pages=document.querySelectorAll('.page');
+        for(j=0;j<pages.length;j++){
+          page=pages[j];toggleClass(page,'active',page.id===id);
+        }
+        window.scrollTo(0,0);
+      }
+      for(i=0;i<pageControls.length;i++){
+        pageControls[i].onclick=function(){showPage(this.getAttribute('data-page'));return false;};
+      }
+      var tutorialTrigger=document.getElementById('tutorial-trigger');
+      var tutorial=document.getElementById('contribution-tutorial');
+      function closeTutorial(){
+        toggleClass(tutorial,'show',false);
+        tutorial.setAttribute('aria-hidden','true');
+        tutorialTrigger.setAttribute('aria-expanded','false');
+        document.body.style.overflow='';
+      }
+      tutorialTrigger.onclick=function(){
+        toggleClass(tutorial,'show',true);
+        tutorial.setAttribute('aria-hidden','false');
+        this.setAttribute('aria-expanded','true');
+        tutorial.scrollTop=0;
+        document.body.style.overflow='hidden';
+      };
+      document.getElementById('tutorial-close').onclick=closeTutorial;
+      tutorial.onclick=function(event){event=event||window.event;if(event.target===tutorial){closeTutorial();}};
+      document.getElementById('announcement-trigger').onclick=function(){toggleClass(announcement,'show',true);announcement.setAttribute('aria-hidden','false');return false;};
+      function closeAnnouncement(){toggleClass(announcement,'show',false);announcement.setAttribute('aria-hidden','true');}
+      document.getElementById('announcement-close').onclick=closeAnnouncement;
+      document.getElementById('announcement-ok').onclick=closeAnnouncement;
+      announcement.onclick=function(event){event=event||window.event;if(event.target===announcement){closeAnnouncement();}};
+      document.onkeydown=function(event){
+        event=event||window.event;
+        var key=event.key||event.keyCode;
+        if(key==='Escape'||key===27){closeAnnouncement();closeTutorial();}
+      };
+    })();
+  </script>
+</body>
+</html>
